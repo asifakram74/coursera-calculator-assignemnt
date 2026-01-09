@@ -1,0 +1,96 @@
+
+body {
+    background-color: rgb(155, 179, 187);
+    font-family:  serif;
+    margin: 0;
+    padding: 0;
+}
+
+.calc-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    padding: 20px;
+}
+
+.calculator {
+    text-align: center;
+    border: 2px solid rgb(44, 129, 158);
+    background-color: rgb(41, 129, 158);
+    border-radius: 10px;
+    padding: 40px 20px;
+    width: 90%;       
+    max-width: 400px;   
+    box-sizing: border-box;
+}
+
+.calculator h1 {
+    font-size: 2rem; 
+    color: white;
+    margin-bottom: 20px;
+}
+
+.calculator h2 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.bar input {
+    width: 90%;        
+    max-width: 300px;   
+    height: 2.2rem;     
+    outline: 0;
+    border-radius: 5px;
+    border: none;
+    padding: 5px 10px;
+    font-size: 1rem;
+}
+
+.btns {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;   
+    justify-content: center;
+    gap: 10px;        
+}
+
+.btns button {
+    flex: 1 1 40%;      
+    max-width: 120px; 
+    height: 2.5rem;
+    font-size: 1rem;
+    border: 2px solid white;
+    border-radius: 10px;
+    margin: 5px;
+    color: grey;
+    transition: 0.3s;
+}
+
+.btns button:hover {
+    color: white;
+    background-color: rgb(41, 129, 158);
+    cursor: pointer;
+}
+
+/* Media Queries for smaller screens */
+@media (max-width: 480px) {
+    .calculator {
+        padding: 30px 15px;
+    }
+    .calculator h1 {
+        font-size: 1.5rem;
+    }
+    .calculator h2 {
+        font-size: 1.2rem;
+    }
+    .btns button {
+        flex: 1 1 80%;   /* Buttons take more width on mobile */
+        max-width: none;
+        font-size: 0.9rem;
+    }
+    .bar input {
+        width: 100%;
+    }
+}
